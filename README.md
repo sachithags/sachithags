@@ -18,5 +18,5 @@ Python, JavaScript, SQL, FastAPI, Docker, AWS, MongoDB, Git
 - MediTrack – Hospital equipment tracker with overdue maintenance alerts (React, Node, Docker)
 
 **Get in touch:**
-- LinkedIn: linkedin.com/in/sachithags](https://www.linkedin.com/in/sachitha-gs-583611299/
+- LinkedIn: linkedin.com/in/sachitha-gs-583611299/
 - Email: sachithags06@gmail.com
