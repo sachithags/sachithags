@@ -1,22 +1,22 @@
-### Hi there 👋 I'm Sachitha GS
+I'm Sachitha GS, an AIML undergraduate at Cambridge Institute of Technology, Bengaluru, graduating in 2027.
 
-**AIML Undergraduate | Full‑stack & AI Product Engineer**  
-Cambridge Institute of Technology, Bengaluru (Graduating 2027)
+I spend most of my time building end‑to‑end machine learning systems, working with LLMs and RAG pipelines, and deploying them to production using Docker and AWS. I also enjoy full‑stack development when it helps turn a model into a usable product.
 
-- 🔭 Currently building scalable apps with **React, Node.js, Docker**
-- 🧠 Deep experience with **MLOps, LLMs, RAG, and Generative AI**
-- 💬 Ask me about deploying AI on AWS, containerisation, and culturally‑adaptive voice agents
-- 📫 Reach me: [LinkedIn](https://linkedin.com/in/sachithags) | sachithags06@gmail.com
-- ⚡ Fun fact: I’m a placement coordinator who once debugged a MongoDB connection for two days straight
+**What I work on:**
+- MLOps pipelines (MLflow, DVC, CI/CD)
+- Retrieval‑Augmented Generation and voice AI
+- Computer vision applications
+- Full‑stack apps with React, Node.js, Express, and MongoDB
 
-**Tech Stack:**
-`Python` `JavaScript` `React` `Node.js` `Express` `FastAPI` `Docker` `AWS` `MongoDB` `GitHub Actions`
+**Tech I use often:**
+Python, JavaScript, SQL, FastAPI, Docker, AWS, MongoDB, Git
 
-**Featured Projects:**
-- [MediTrack](https://github.com/sachithags/MediTrack) – Hospital equipment tracker (React, Node, Docker, CI/CD)
-- [RetainAI](https://github.com/sachithags/RetainAI) – Attrition prediction + LLM retention engine (Python, FastAPI, AWS)
-- [Warmth Voice Agent](https://github.com/sachithags/Warmth_Voice_Agent) – Culturally adaptive voice AI (Ollama, Whisper, Edge TTS)
-- [Smart Traffic Monitor](https://github.com/sachithags/Smart_Traffic_Monitering) – YOLO‑based adaptive traffic signals
+**Recent projects:**
+- RetainAI – Predicts employee attrition and generates retention plans using XGBoost and a RAG pipeline
+- Warmth Voice Agent – A voice assistant that adapts its tone when it detects Hinglish
+- Smart Traffic Monitor – Real‑time vehicle detection and adaptive signal control with YOLOv5
+- MediTrack – Hospital equipment tracker with overdue maintenance alerts (React, Node, Docker)
 
----
-*“Builders who can ship working systems, not just complete tutorials.”*
+**Get in touch:**
+- LinkedIn: linkedin.com/in/sachithags](https://www.linkedin.com/in/sachitha-gs-583611299/
+- Email: sachithags06@gmail.com
